@@ -89,7 +89,7 @@ Niet veel te vertellen over vandaag, ik ben vooral verder gegaan met mijn app, a
 Goede dag, niet super veel om op te reflecteren.
 
 
-## Donderdag 18-11-2021
+## Donderdag 02-12-2021
 
 ### Samenvatting:
 Vandaag aardig wat progressie gemaakt, app is qua basis af en ben begonnen aan mijn extra functie. Dit wordt nog wel een uitdaging en dit is ook niet onderdeel van mijn ingeleveerde werk. Gewoon iets om mij zelf uit te dagen en nog meer te werken met React. Zo leer ik het framework steeds een stukje beter.
