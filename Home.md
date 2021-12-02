@@ -18,4 +18,4 @@ Hierin is mijn wekelijkse proces te vinden voor dit onderdeel. Ik zal per dag ko
 # Bronnenlijst
 * [Bronnenlijst](https://github.com/DaanKetelaars/Top-3-Albums/wiki/Bronnenlijst)
 # Beoordeling
-* [Rubic](https://github.com/DaanKetelaars/Top-3-Albums/wiki/Rubric)
+* [Rubric](https://github.com/DaanKetelaars/Top-3-Albums/wiki/Rubric)
