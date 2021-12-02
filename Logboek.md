@@ -19,66 +19,81 @@ Vandaag ben ik bezig geweest met het bedenken van een concept. Het leek mij tof 
 ![concept design](https://github.com/DaanKetelaars/Top-3-Albums/blob/main/wiki-files/assets/images/WhatsApp%20Image%202021-11-23%20at%203.28.44%20PM.jpeg)
 
 ### Reflectie:
-Nou uiteindelijk is het mij niet gelukt om de bar chart werkend te krijgen. Ik was nu ook nog vooral bezig met mijn data (dit wordt wel een terugkomend ding in dit logboek). Dus heb ik mij nog niet heel erg gefocust op D3 en de bar chart. Wel heb ik even rond geneusd. De structuur is wel duidelijk, maar soms worden er dingen gedaan in D3 die nog wat vaag zijn voor mij. Dus dat wordt wel een challenge haha... 🙃
+Het was even handig om een concept te maken en zo te kijken wat ik wilden doen. Qua data is er bij LastFM niet zoveel. Dus ik moet creatief zijn in wat ik wil doen. Ik wilden echt iets speciaals maken en niet iets heel flat of simpel. Op dit moment is dat nog wel in mijn design. Het is een goede start, kijken of ik nog wat beters kan verzinnen in de aankomende dagen.
 
-## Woensdag 10-11-2021
-
-### Samenvatting:
-Midden van de week? Bijna tijd voor een goudgele rakker, natte klets of spa goud. Vandaag kregen wij nog meer informatie in het college van Vincent over D3 scales. Het was wel interessant om te zien wat je met scales kan. Het is mij op dit moment nog niet helemaal duidelijk wat scales nou precies is en doen. Dit wil ik dan ook even beter gaan onderzoeken. Dat is sowieso wel iets wat ik wil gaan doen, echt de code die ik aan het einde heb goed begrijpen. Het is wel leuk als ik iets heb en dat het werkt. Maar weet ik dan ook hoe de code zoiets moois renderd? Noooope, dus het is belangrijk om de documentatie te blijven lezen van D3, want ik merk wel hoe beter je de code begrijpt (ook al zijn het kleine delen), dan schrijf je het wel gemakkelijker. Dit had ik bij Functional Programming ook. 
-
-### Reflectie:
-Een redelijk geslaagde dag, ik ben nog steeds bezig met (yes, you guessed it right)...data. Ik probeer namelijk mijn code te verdelen in modules. Ik wil mij wel blijven uitdagen, maar het moet niet in de weg staan van mijn eind resultaat. Dus ik ga morgen wel even om hulp vragen hoe ik dit het beste kan aanpakken. 
-
-## Donderdag 11-11-2021
+## Woensdag 24-11-2021
 
 ### Samenvatting:
-Donderdag, ook wel Donderopmeterrorsdag. Nee, het is wel een gedoe om mijn code te structureren in die modules. Hier later meer over. Wat hebben wij vandaag gedaan? Wij hebben van Robert een college gehad over data.joins en transitions in D3. Dit was wel heel tof om te zien wat er allemaal mogelijk is. De code was helder en goed te begrijpen. Het was fijn om nog even een extra uitleg te krijgen over data.joins, update, enter en exit. Dit is toch denk ik wel het lastigste stuk van D3 voor mij. Ook ben ik naar Robert geweest om even te zitten met mijn problemen qua het verdelen van mijn code in modules. Hij heeft mij hier aardig op weg geholpen en een mooie oplossing voor gevonden. Ik kwam er niet uit hoe ik mijn data kan returnen, ik had het wel juiste geïmporteerd en geëxporteerd. Het lag dus aan de return, dit is nu via een async gedaan. Robert gaf ook aan dat het handig is om eerst alles in 1 bestand te doen en dan pas het te verdelen. Misschien dat ik dit later wel ga doen, voor nu hou ik de modules aan. 
+Op de planning stond een heel tof college, gegeven door web agency Level30Wizards (Ex CMD studenten). Ze zijn gespecialiseerd in ThreeJS. Hier gaven zij ook een college in, ThreeJS kun je koppelen aan je framework. Helemaal aan React, ook kun je het gebruiken voor hele toffe data visualisaties. Na dit college ben ik gelijk aan de slag gegaan om te kijken of ik zelf iets kon doen met ThreeJS. Ik had het idee om een object te renderen wat te maken heeft met de artiest of het album en dit object bestaat dan uit lose particles. Deze particles zijn dan allemaal data punten, namelijk de luisteraars. Dus elk puntje is 1 luisteraar. Dat kan oplopen tot 6 miljoen puntjes. Heel vet, helemaal omdat ik hier nog een cursus voor had ook nog (minus het koppelen van de data). 
+
+Awwwards cursus 👉 [https://www.awwwards.com/academy/course/impress-everyone-with-a-3d-particle-scene-starting-from-bad-models](https://www.awwwards.com/academy/course/impress-everyone-with-a-3d-particle-scene-starting-from-bad-models)
+
 
 ### Reflectie:
-Goede dag, erg blij dat ik uiteindelijk mijn data kan gebruiken en zo door kan naar D3. Ik heb erg lang gedaan over een lullig probleem. Ik denk dat ik dit de volgende keer wel anders moet aanpakken, misschien toch eerst alles in 1 bestand en dan later de uitdaging zoeken. Dus eerst iets hebben wat voldoende is, voor de zekerheid. Daarna kun je los gaan en jezelf uitdagen.
+Een redelijk geslaagde dag, veel gedaan en geleerd. Helemaal op gebied van ThreeJS. Ik ben wel blij wat ik uiteindelijk gedaan heb in die korte cursus. Toch wordt het nog echt een opdracht dit te koppelen aan mijn dataset en ook nog toe te voegen in mijn react-app. Veel uitdagingen.
 
-
-## Vrijdag 12-11-2021
+## Donderdag 25-11-2021
 
 ### Samenvatting:
-Friyayyyyy... sorry. Vandaag was er een les van Suwi. Hierin ging hij nog wat kleine basis JS dingentjes uitleggen. Eerlijk gezegd had hij wel wat dingen die ik of nog niet wist, of juist goed kon gebruiken. Dus dat was wel erg prettig. Daarna ging hij verder met D3. Het bespreken van verschillende charts. Bar charts zijn wel leuk, maar wat als je wat anders wilt? Nou hier heeft Suwi het dus over gehad. Van line charts tot aan pie charts. Dit was wel fijn, want zelf wil ik toch echt iets anders hebben dan een bar chart. Dus het is prettig dat ik dit college heb gevolgd. Voor de rest ben ik die dag verder gegaan met D3 en het proberen om mijn data eraan te koppelen. Dit was nog wel een lastige opgave. 
+Ik ben vandaag verder gegaan met mijn ThreeJS project. Dit schiet aardig op en ik heb ook bijna opgelost hoe ik mijn data eraan kan koppelen. Toch wordt het nog wel echt een opdracht en begin in klein beetje te twijfelen of het wel gaat lukken voor eind volgende week. 
+
+Dit is wat ik tot nu toe heb. Het object is de teddybeer die je kan zien op het album Graduation van Kanye West.
+
+![https://github.com/DaanKetelaars/Top-3-Albums/blob/main/wiki-files/assets/Schermopname-2021-12-02-om-19.27.38_1.gif](https://github.com/DaanKetelaars/Top-3-Albums/blob/main/wiki-files/assets/Schermopname-2021-12-02-om-19.27.38_1.gif)
+
+Misschien is het handig om een concept te bedenken ook buiten ThreeJS om. Wat ik dus eerst had in mijn design. Want ik wil niet uiteindelijk met lege handen staan. Denk dat dit meer een project voor in de toekomst is. 
 
 ### Reflectie:
-Een redelijk goede dag, je merkt dat je wel aan het einde van de week zit. Dus qua motivatie lag het wat laag. Toch was het fijn om het college van Suwi te krijgen, even wat opheldering. Maar persoonlijk heb ik die dag niet super veel productiefs gedaan. Door naar volgende week, dan wil ik echt wel wat in D3 renderen met mijn eigen data.
+Het is goed om dingen uit te proberen, maar toch is het slimmer om de knoop door te hakken en voor iets gemakkelijkers te gaan. ThreeJS is super tof, en ik wil hier heel graag nog veel meer mee gaan doen. Nu is het alleen niet handig, vaak loop ik op dit soort dingen vast. Ook door de korte periode die we hebben. 2 weken is gewoon niet te doen. Ik ga wel even langs Angelo morgen om te kijken wat het beste is om te doen en hoe hij mijn ThreeJS code vind op dit moment.
+
+## Vrijdag 26-11-2021
+
+### Samenvatting:
+Ik ben even langs Angelo gegaan, hij kwam wel met wat aanpassingen en vooral het versimpelen van mijn code. Hierna dacht ik toch wel dat dit mij teveel tijd gaat kosten, helemaal omdat ik nog niet super begaan ben met ThreeJS. Daarom ga ik toch kijken of ik wat kan verzinnen binnen in react. Dus ik laat mijn ThreeJS project even liggen. Ik wil dat wel oppakken in mijn vrije tijd! Nu moet ik wel iets gaan bedenken, want ik heb nog maar 1 week.
+
+
+### Reflectie:
+Je merkt dat het heel tof is om dit soort dingen uit te proberen, maar binnen 2 weken is gewoon niet haalbaar. Zoals ik al eerder aangaf. Ook is het handig om van te voren echt een goed plan te hebben wat je nou wil maken, hier ben ik wat minder in. Daardoor doe ik steeds maar iets en loopt het uit tot een kleine chaos. Waardoor ik in tijdsnood raak. Wel een goede les voor toekomstige projecten.
 
 
 # Week 2
 
 
-## Maandag 15-11-2021
+## Maandag 29-11-2021
 
 ### Samenvatting:
-Na een heeeeurlijk weekend gehad te hebben en voor het laatst nog even los hebben kunnen gaan voordat de maatregelen in gingen, was het weer tijd voor tromgeroffel 🥁..🥁..🥁..🥁.. D3 🥳. Ik had vandaag even een thuis dagje om mij extra te focussen op mijn code. Helemaal het koppelen van mijn data aan D3. Hier loop ik nu al een tijdje mee te kloten en ik ben er nog steeds niet helemaal uit wat er mis gaat. Ik ben vooral met debuggen bezig geweest, kijken waar de fout nou precies zit. Voor de rest heb ik niet meer uit kunnen voeren die dag. Ook dit hoort bij programmeren. 
+Ik ben begonnen met mijn nieuwe concept. Ik wil dat je kan zoeken op een artiest en dan de 3 top albums krijgt. Dit is op basis van het aantal luisteraars van het album. Dus de 3 met de meeste luisteraars worden getoond. Ik ben met de basis begonnen en denk dat dit wel moet lukken binnen 4 dagen. 
 
 ### Reflectie:
-Zelf kan ik mij soms iets beter concentreren thuis, even mijn muziek in en knallen. Op school heb ik soms wel de afleiding en merk ik toch dat er dan vaak minder gedaan wordt. Soms is het juist andersom, maar ik merkte vorig week dat het toch niet helemaal opschoot. Ik had vandaag echt het gevoel dat ik wat achterliep. Dus ik moet echt doorpakken om alles voor donderdag 17:00 af te krijgen.
+Goede start aan een "nieuw project", ik denk dat dit concept haalbaar is. Ook leer ik zo veel beter React en dat was ook wel een doel voor mij.
 
-## Dinsdag 16-11-2021
+## Dinsdag 30-11-2021
 
 ### Samenvatting:
-Vandaag weer een thuisdag, ik wil mijn code even resetten. Dus van het begin beginnen. Ik heb wel wat gevonden wat de fout zou kunnen zijn. Dus het idee was om erachter te komen wat er nou precies fout gaat. Uiteindelijk liep ik zo in een puinhoop dat ik de hoop een beetje op had gegeven. Ik zat met allemaal code die niet meer lekker werkten en had ook zoiets van, ja als het donderdag af moet dan red ik het niet meer. Dus een beetje lastig. Totdat ik de hulp had gevraagd van een klasgenoot, Tristan. Credits naar hem, hij gaf aan wat Robert een paar dagen geleden ook al zei. Doe alles nou is in 1 bestand en fetch je data gewoon met d3.json. Dit had ik gedaan en uiteindelijk werkte alles, nou ik sprong een gat in de lucht van blijdschap. Soms zie je die kleine dingen even niet meer als je zo lang bezig bent met hetzelfde, dus het is fijn dat dit uiteindelijk opgelost is. Dit gaf mij weer de motivatie voor de laatste paar dagen.
+Ik wil nu mijn API link dynamic maken. Dit betekent dat op input van de gebruiker past de api key zich aan. Zo kan ik steeds andere artiesten renderen. LastFM geeft namelijk een API key met een vaste waarde. Dit wil ik dus dynamic maken, zo krijg je meer interactie in je app. Uiteindelijk is het mij gelukt, ik heb hier gebruik gemaakt van UseEffect en UseState. 
+
+Meer over UseEffect hier 👉 [https://github.com/DaanKetelaars/Top-3-Albums/wiki/React-&-UseEffect](https://github.com/DaanKetelaars/Top-3-Albums/wiki/React-&-UseEffect)
+
+Dit is heel tof en nu moet ik nog even goed neergaan zetten!
 
 ### Reflectie:
-Het is soms erg handig om andere naar je code te laten kijken, ik merk dat ik soms teveel zelf wil doen. Dit komt ook omdat het zelf wil leren en begrijpen. Alleen, moet dit niet altijd het geval zijn. Dus het is erg fijn dat Tristan mij op weg heeft geholpen hierin. Nu kan ik eindelijk verder en mijn chart klaar maken voor donderdag. Ik heb nu een goede boost gekregen en ga nog 2 dagen knallen!
+Heel blij met deze functie en dat het uiteindelijk werkt. Dit is het mooie van React dat je dit eigenlijk best simpel kan oplossen. Toch was het nog wel een gedoe, ben er de hele dag mee bezig geweest. Uiteindelijk heb ik van een klasgenoot, Tristan wat hulp gekregen. Ik had even een vers paar ogen nodig, hij zag iets wat ik steeds niet zag namelijk...
 
-## Woensdag 17-11-2021
+## Woensdag 01-12-2021
 
 ### Samenvatting:
-Vandaag weer naar school toe, meer ook omdat ik nog wat vragen had. Uiteindelijk op school is het mij gelukt om de bar chart te renderen met mijn eigen data erin, ook een transitie. Nu moest ik nog een interactie bedenken, ik zat te denken aan tooltips. Dat je precies kan zien hoeveel de data nou eigenlijk is. Nu krijg je een vaag idee, maar niet de exacte data. Dit is uiteindelijk ook gelukt, alleen kwam ik op wat errors uit. Toen heeft Vincent mij wat op weg geholpen en had hij nog wat kleine dingen laten zien in de console. Hierin kon je beter zien wat er allemaal gebeurt binnen in D3 en je data. Dit was wel fijn om te zien, zo krijg je toch een beter beeld. Alles werkt en staat, nu wil ik de uitdaging gaan zoeken (nadat ik mijn wiki heb bijgewerkt...). Ik wil proberen om een chart te zoeken die wat meer gerelateerd is aan mijn data, namelijk muziek. Ik zat te denken aan pie charts, circular charts of juist charts die lijken op audio waves. Dit is nog best ingewikkeld en een leuke uitdaging. Hier heb ik nu wel de tijd voor gelukkig!
+Niet veel te vertellen over vandaag, ik ben vooral verder gegaan met mijn app, alles netjes neerzetten en meerdere objects keys renderen. Ook ben ik nog aan het kijken voor een extra functie, misschien een album info pagina. Dus als je op een album klikt dat je dan meer info krijgt over het specifieke album. LastFM heeft hier een API voor namelijk.
+
 
 ### Reflectie:
-Goede en productieve werkdag, zoals ik aangaf kan dit thuis maar ook zeker op school. Mijn wiki moet ik nog wel echt aan werken en ik merk dat ik dit altijd tot het laatste moment bewaar, niet handig. Dit moet ik echt veel beter oppakken. Het committen doe ik nu al vaker en gaat al beter. De wiki updaten mag echt nog veel beter. Want nu moet ik aan het einde nog veel tijd daarin steken wat ik had kunnen gebruiken voor wat anders.
+Goede dag, niet super veel om op te reflecteren.
 
 
 ## Donderdag 18-11-2021
 
 ### Samenvatting:
-Vandaag weer naar school toe, meer ook omdat ik nog wat vragen had. Uiteindelijk op school is het mij gelukt om de bar chart te renderen met mijn eigen data erin, ook een transitie. Nu moest ik nog een interactie bedenken, ik zat te denken aan tooltips. Dat je precies kan zien hoeveel de data nou eigenlijk is. Nu krijg je een vaag idee, maar niet de exacte data. Dit is uiteindelijk ook gelukt, alleen kwam ik op wat errors uit. Toen heeft Vincent mij wat op weg geholpen en had hij nog wat kleine dingen laten zien in de console. Hierin kon je beter zien wat er allemaal gebeurt binnen in D3 en je data. Dit was wel fijn om te zien, zo krijg je toch een beter beeld. Alles werkt en staat, nu wil ik de uitdaging gaan zoeken (nadat ik mijn wiki heb bijgewerkt...). Ik wil proberen om een chart te zoeken die wat meer gerelateerd is aan mijn data, namelijk muziek. Ik zat te denken aan pie charts, circular charts of juist charts die lijken op audio waves. Dit is nog best ingewikkeld en een leuke uitdaging. Hier heb ik nu wel de tijd voor gelukkig!
+Vandaag aardig wat progressie gemaakt, app is qua basis af en ben begonnen aan mijn extra functie. Dit wordt nog wel een uitdaging en dit is ook niet onderdeel van mijn ingeleveerde werk. Gewoon iets om mij zelf uit te dagen en nog meer te werken met React. Zo leer ik het framework steeds een stukje beter.
+
 
 ### Reflectie:
-Goede en productieve werkdag, zoals ik aangaf kan dit thuis maar ook zeker op school. Mijn wiki moet ik nog wel echt aan werken en ik merk dat ik dit altijd tot het laatste moment bewaar, niet handig. Dit moet ik echt veel beter oppakken. Het committen doe ik nu al vaker en gaat al beter. De wiki updaten mag echt nog veel beter. Want nu moet ik aan het einde nog veel tijd daarin steken wat ik had kunnen gebruiken voor wat anders.
+Heb even gas gegeven voor de laatste loodjes, maar hij is af. Ben blij met het resultaat en had dit een paar weken geleden niet verwacht te kunnen maken. Helemaal niet in zo'n een korte tijd. Ook veel geleerd en dat neem ik ook mee in toekomstige projecten!
