@@ -3,19 +3,20 @@ Mijn dagelijkse "dagboek". Hierin een korte samenvatting van de dag en een refle
 # Week 1
 
 
-## Maandag 08-11-2021
+## Maandag 22-11-2021
 
 ### Samenvatting:
-Vandaag hebben wij van Vincent een korte intro gekregen in SVG en CSS animaties. Ook kregen wij een korte intro in D3. Nou was het idee om eerst met SVG en CSS animaties te beginnen om zo een goede basis te kweken voordat je gaat beginnen met D3. Hier heb ik dan ook aangewerkt de hele dag. Het gehele verhaal kun je hieronder terug vinden. Voor de rest was er niet veel meer te doen deze dag. Gewoon een kleine start en misschien een soort recap.
-* [Starten met D3 & SVG](https://github.com/DaanKetelaars/Front-end-Data/wiki/starten-met-D3-&-SVG)
+Vandaag was het begin van Front-end Applications. Vandaag kregen wij een intro in React, React is wel één van de meest gebruikte frameworks, gemaakt door Facebook. Zelf had ik hier al deels in gewerkt, maar ik had erg veel zin in dit onderdeel. Mijn kennis is wel wat minder op het gebied van React. Dus ik probeer dan ook zoveel mogelijk te leren in deze 2 weken. Ik had hiervoor ook wel een cursus van React gedaan, alleen is de code hiervan al weer wat achterhaald.
 
 ### Reflectie:
-Zelf was ik al bekend met SVG en CSS animaties. SVG was nog even wennen en zoeken, hier heb ik niet heel vaak mee gewerkt. Toch was het wel te doen. CSS animaties was geen probleem, alleen even wat opfrissen omdat ik het een tijdje niet meer gebruikt had. Uiteindelijk is de SVG aanmaken en animatie goed gelukt en zonder enige problemen. Morgen beginnen met D3, daar kijk ik wel erg naar uit. Dat wordt wel een uitdaging...
+Ik denk dat React een uitdaging gaat worden, wel een leuke uitdaging. Zelf vind ik dit wel erg tof, werken in frameworks en bezig zijn met de front-end. Gepaard met Data maakt het nog wel wat interessanter. 
 
-## Dinsdag 09-11-2021
+## Dinsdag 23-11-2021
 
 ### Samenvatting:
-Op deze o zo mooie dinsdag ochtend, kregen wij een verdere introductie in D3 en liepen we door de rubric heen. Het was even wennen hoe D3 precies werkt, nou zijn de basics niet super ingewikkeld. Alleen hoe verder je wilt, hoe lastiger het wordt. Zo kregen wij na deze introductie die wel verhelderend was, de opdracht om een bar chart in onze eigen omgeving te krijgen. Dit was gebaseerd op deze tutorial: https://www.sgratzl.com/d3tutorial/. Een leuke challenge voor de dag, toch...
+Vandaag ben ik bezig geweest met het bedenken van een concept. Het leek mij tof om iets te doen met albums van artiesten. Ik ben nog steeds bezig met LastFM. Ik wilde alleen even afstappen van de top 50 artiesten. Zelf had ik een klein ontwerpje gemaakt om een idee te geven van wat ik wilde doen. Dit design staat niet vast, maar zo kan ik wel even mijn ideeën die in mijn hoofd zitten visueel maken voor mij zelf. 
+
+![concept design](https://github.com/DaanKetelaars/Top-3-Albums/blob/main/wiki-files/assets/images/WhatsApp%20Image%202021-11-23%20at%203.28.44%20PM.jpeg)
 
 ### Reflectie:
 Nou uiteindelijk is het mij niet gelukt om de bar chart werkend te krijgen. Ik was nu ook nog vooral bezig met mijn data (dit wordt wel een terugkomend ding in dit logboek). Dus heb ik mij nog niet heel erg gefocust op D3 en de bar chart. Wel heb ik even rond geneusd. De structuur is wel duidelijk, maar soms worden er dingen gedaan in D3 die nog wat vaag zijn voor mij. Dus dat wordt wel een challenge haha... 🙃
