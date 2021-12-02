@@ -12,4 +12,4 @@
 # Bronnenlijst
 * [Bronnenlijst](https://github.com/DaanKetelaars/Top-3-Albums/wiki/Bronnenlijst)
 # Beoordeling
-* [Rubic](https://github.com/DaanKetelaars/Top-3-Albums/wiki/Rubic)
+* [Rubric](https://github.com/DaanKetelaars/Top-3-Albums/wiki/Rubric)
