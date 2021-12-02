@@ -1,8 +1,8 @@
-In deze wiki kun je mijn gehele proces lezen van Front-end data.
+In deze wiki kun je mijn gehele proces lezen van Front-end Apps.
 
 
 # Projectinhoud 📔
-Front-end Data. Beginnen met de javascript library D3, hiermee kunnen we daadwerkelijk interactie en animatie in onze data brengen. Zo wordt de data gevisualiseerd en staat het niet als platte tekst in de console of terminal. 
+Front-end Applications. Bouw je data visualisatie om in een framework. De standaard is met React, maar je mag ook kiezen voor een ander framework. 
 
 ### Concept:
 
@@ -11,9 +11,9 @@ Hierin is mijn wekelijkse proces te vinden voor dit onderdeel. Ik zal per dag ko
 * [Logboek](https://github.com/DaanKetelaars/Front-end-Data/wiki/Logboek)
 
 # Documentatie
-* [Starten met D3 & SVG](https://github.com/DaanKetelaars/Front-end-Data/wiki/starten-met-D3-&-SVG)
-* [Introductie en live coding D3](https://github.com/DaanKetelaars/Front-end-Data/wiki/Introductie-en-live-coding-D3)
-* [D3 Transitions](https://github.com/DaanKetelaars/Front-end-Data/wiki/D3-Transitions)
+* [Intro React](https://github.com/DaanKetelaars/Front-end-Data/wiki/starten-met-D3-&-SVG)
+* [React & Routing](https://github.com/DaanKetelaars/Front-end-Data/wiki/Introductie-en-live-coding-D3)
+* [React & UseEffect](https://github.com/DaanKetelaars/Front-end-Data/wiki/D3-Transitions)
 # Bronnenlijst
 * [Bronnenlijst](https://github.com/DaanKetelaars/Front-end-Data/wiki/Bronnenlijst)
 # Beoordeling
