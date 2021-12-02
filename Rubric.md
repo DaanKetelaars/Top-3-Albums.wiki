@@ -1,3 +1,7 @@
+## Rubric
+
+De rubric voor Front-end Data. Handig om dit even op een rijtje te hebben, zo weet ik waar ik precies sta aan het einde. Ook weet ik wat mijn doel is en wat haalbaar is.
+
 <!--lint disable no-html maximum-line-length-->
 
 <table>
