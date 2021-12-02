@@ -6,8 +6,8 @@
 
 # Documentatie
 * [Intro React](https://github.com/DaanKetelaars/Top-3-Albums/wiki/Intro-React)
-* [React & UseEffect](https://github.com/DaanKetelaars/Front-end-Data/wiki/D3-Transitions)
-* [React & Routing](https://github.com/DaanKetelaars/Front-end-Data/wiki/Introductie-en-live-coding-D3)
+* [React & UseEffect](https://github.com/DaanKetelaars/Top-3-Albums/wiki/React-&-UseEffect)
+* [React & Routing](https://github.com/DaanKetelaars/Top-3-Albums/wiki/React-&-Routing)
 
 # Bronnenlijst
 * [Bronnenlijst](https://github.com/DaanKetelaars/Top-3-Albums/wiki/Bronnenlijst)
