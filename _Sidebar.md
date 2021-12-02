@@ -5,7 +5,7 @@
 
 
 # Documentatie
-* [Intro React](https://github.com/DaanKetelaars/Front-end-Data/wiki/starten-met-D3-&-SVG)
+* [Intro React](https://github.com/DaanKetelaars/Top-3-Albums/wiki/Intro-React)
 * [React & UseEffect](https://github.com/DaanKetelaars/Front-end-Data/wiki/D3-Transitions)
 * [React & Routing](https://github.com/DaanKetelaars/Front-end-Data/wiki/Introductie-en-live-coding-D3)
 
